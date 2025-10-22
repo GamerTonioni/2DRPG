@@ -79,7 +79,7 @@ class LoginWindow:
         self.current_username = username
         if username != "" and password != "":
             # Open database connection
-            conn = sqlite3.connect('Programming Project/Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
+            conn = sqlite3.connect('Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
             c = conn.cursor()
             # Check if user already exists
             c.execute("SELECT * FROM users WHERE username=?", (username,))
@@ -106,7 +106,7 @@ class LoginWindow:
     
     def check_credentials(self, username, password):
         # Open database connection
-        conn = sqlite3.connect('Programming Project/Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
+        conn = sqlite3.connect('Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
         c = conn.cursor()
 
         # Check if user exists and password is correct
@@ -130,7 +130,7 @@ class LoginWindow:
 
     def register_stats(self, username):
         # Open database connection
-        conn = sqlite3.connect('Programming Project/Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
+        conn = sqlite3.connect('Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
         c = conn.cursor()
 
         # Insert new stats for user into database
@@ -143,7 +143,7 @@ class LoginWindow:
     
     def get_user_stats(self,username,player):
         # establish a connection to the database
-        conn = sqlite3.connect('Programming Project/Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
+        conn = sqlite3.connect('Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
         
         # create a cursor object
         c = conn.cursor()
@@ -166,7 +166,7 @@ class LoginWindow:
         conn.close()
     
     def get_all_users(self):#gets all info from users table
-        conn = sqlite3.connect('Programming Project/Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
+        conn = sqlite3.connect('Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
         c = conn.cursor()
         c.execute("SELECT * FROM users")
         rows = c.fetchall()
@@ -174,7 +174,7 @@ class LoginWindow:
         return rows
 
     def get_all_stats(self):#gets all info from stats table
-        conn = sqlite3.connect('Programming Project/Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
+        conn = sqlite3.connect('Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
         c = conn.cursor()
         c.execute("SELECT * FROM stats")
         rows = c.fetchall()
@@ -183,7 +183,7 @@ class LoginWindow:
 
     def update_stats_in_database(self,player):
         if self.logged_in == True:
-            conn = sqlite3.connect('Programming Project/Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
+            conn = sqlite3.connect('Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
             c = conn.cursor()
             c.execute(f"UPDATE stats SET enemy_defeated = {player.enemy_defeated}, "
               f"health = {player.stats['health']}, "
@@ -197,7 +197,7 @@ class LoginWindow:
     def handle_player_death(self,player):
         if player.check_death():
             # Connect to the database
-            conn = sqlite3.connect('Programming Project/Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
+            conn = sqlite3.connect('Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
             c = conn.cursor()
 
             # Delete the rows that satisfy the condition from the "users" table
@@ -222,7 +222,7 @@ class LoginWindow:
     def run(self):
         
         # Connect to the database (creates the database if it doesn't exist)
-        conn = sqlite3.connect('Programming Project/Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
+        conn = sqlite3.connect('Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
 
         # Create a cursor object to execute SQL commands
         c = conn.cursor()

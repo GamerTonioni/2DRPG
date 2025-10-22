@@ -21,7 +21,7 @@ class Leaderboard:
 
     def get_leaderboard(self):
         # Connect to the database
-        conn = sqlite3.connect('Programming Project/Code/Prototype 3/Stage 2 Proof - Improvements/users.db')
+        conn = sqlite3.connect('Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
         c = conn.cursor()
 
         # Retrieve user stats

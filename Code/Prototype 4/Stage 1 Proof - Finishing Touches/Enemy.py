@@ -151,9 +151,9 @@ class Enemy(Character):
             if self.enemy_type == 'Vampire':
                 self.end = True
                 #self.screen = pygame.display.set_mode((WIDTH, HEIGHT))
-                DEATH_TEXT1 = pygame.font.Font("Programming Project/Assets/BackgroundAssets/Font/font.ttf", 20).render(
+                DEATH_TEXT1 = pygame.font.Font("Assets/BackgroundAssets/Font/font.ttf", 20).render(
                     "You have won.", 1, BLACK)
-                DEATH_TEXT2 = pygame.font.Font("Programming Project/Assets/BackgroundAssets/Font/font.ttf", 20).render(
+                DEATH_TEXT2 = pygame.font.Font("Assets/BackgroundAssets/Font/font.ttf", 20).render(
                     "Congratulations.", 1, BLACK)
                 
                 self.screen = pygame.display.get_surface()

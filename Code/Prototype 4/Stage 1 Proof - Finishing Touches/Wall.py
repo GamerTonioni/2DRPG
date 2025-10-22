@@ -9,7 +9,7 @@ class Wall(pygame.sprite.Sprite):#defines a new class 'Wall' and inherits from s
         #sprite's properties and adding it to specified sprite groups
         self.spritesheet = pygame.image.load(#loads an image and assigns it to the spritesheet property
             #convert_alpha allows the image to be made into a format that is displayed more efficiently in pygame
-            'Programming Project/Assets/BackgroundAssets/rpg tileset/tileset regular.png').convert_alpha()
+            'Assets/BackgroundAssets/rpg tileset/tileset regular.png').convert_alpha()
         self.original_image = self.spritesheet.subsurface(pygame.Rect(16,0,16,16))#takes a part of the spritesheet image
         #and assigns the image to the original_image property - which is a single tile
         self.image = pygame.transform.scale(self.original_image,(64,64))#creates a new image with desired size

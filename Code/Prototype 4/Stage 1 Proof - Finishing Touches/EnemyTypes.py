@@ -19,7 +19,7 @@ class Skeleton(Enemy):
     def import_enemy_assets(self):
         #Walk Spritesheet
         self.right_walk_spritesheet = pygame.image.load(#loading spritesheet
-			'Programming Project/Assets/CharacterAssets/Enemy/Skeleton/Skeleton_Warrior/Walk.png')
+			'Assets/CharacterAssets/Enemy/Skeleton/Skeleton_Warrior/Walk.png')
         self.right_walk1 = self.right_walk_spritesheet.subsurface(pygame.Rect(46,63,36,65))
         #self.right_walk1_scaled = pygame.transform.scale(self.right_walk1,(32,32))
         self.right_walk2 = self.right_walk_spritesheet.subsurface(pygame.Rect(178,63,36,65))
@@ -38,7 +38,7 @@ class Skeleton(Enemy):
         self.left_walk7 = pygame.transform.flip(self.right_walk7,True,False)
         #Idle spritesheet
         self.right_idle_spritesheet = pygame.image.load(#loading spritesheet
-            'Programming Project/Assets/CharacterAssets/Enemy/Skeleton/Skeleton_Warrior/Idle.png')
+            'Assets/CharacterAssets/Enemy/Skeleton/Skeleton_Warrior/Idle.png')
         self.right_idle1 = self.right_idle_spritesheet.subsurface(pygame.Rect(38,70,53,58))
         self.right_idle2 = self.right_idle_spritesheet.subsurface(pygame.Rect(166,70,51,58))
         self.right_idle3 = self.right_idle_spritesheet.subsurface(pygame.Rect(294,70,49,58))
@@ -57,7 +57,7 @@ class Skeleton(Enemy):
 
         #Attack spritesheet
         self.right_attack_spritesheet = pygame.image.load(#loading spritesheet
-            'Programming Project/Assets/CharacterAssets/Enemy/Skeleton/Skeleton_Warrior/Attack_1.png')
+            'Assets/CharacterAssets/Enemy/Skeleton/Skeleton_Warrior/Attack_1.png')
         self.right_attack1 = self.right_attack_spritesheet.subsurface(pygame.Rect(22,66,47,62))
         self.right_attack2 = self.right_attack_spritesheet.subsurface(pygame.Rect(146,66,53,62))
         self.right_attack3 = self.right_attack_spritesheet.subsurface(pygame.Rect(291,69,42,59))
@@ -72,7 +72,7 @@ class Skeleton(Enemy):
 
         #Death spritesheet
         self.right_dead_spritesheet = pygame.image.load(#loading spritesheet
-            'Programming Project/Assets/CharacterAssets/Enemy/Skeleton/Skeleton_Warrior/Dead.png')
+            'Assets/CharacterAssets/Enemy/Skeleton/Skeleton_Warrior/Dead.png')
         self.right_dead1 = self.right_dead_spritesheet.subsurface(pygame.Rect(43,70,39,58))
         self.right_dead2 = self.right_dead_spritesheet.subsurface(pygame.Rect(172,73,39,55))
         self.right_dead3 = self.right_dead_spritesheet.subsurface(pygame.Rect(287,91,51,37))
@@ -114,7 +114,7 @@ class  Zombie(Enemy):
     def import_enemy_assets(self):
         #Walk Spritesheet
         self.right_walk_spritesheet = pygame.image.load(#loading spritesheet
-			'Programming Project/Assets/CharacterAssets/Enemy/Zombie/Wild Zombie/Walk.png')
+			'Assets/CharacterAssets/Enemy/Zombie/Wild Zombie/Walk.png')
         self.right_walk1 = self.right_walk_spritesheet.subsurface(pygame.Rect(18,60,51,36))
         #self.right_walk1_scaled = pygame.transform.scale(self.right_walk1,(32,32))
         self.right_walk2 = self.right_walk_spritesheet.subsurface(pygame.Rect(116,66,54,30))
@@ -140,7 +140,7 @@ class  Zombie(Enemy):
 
         #Idle spritesheet
         self.right_idle_spritesheet = pygame.image.load(#loading spritesheet
-            'Programming Project/Assets/CharacterAssets/Enemy/Zombie/Wild Zombie/Idle.png')
+            'Assets/CharacterAssets/Enemy/Zombie/Wild Zombie/Idle.png')
         self.right_idle1 = self.right_idle_spritesheet.subsurface(pygame.Rect(33,63,30,33))
         self.right_idle2 = self.right_idle_spritesheet.subsurface(pygame.Rect(129,63,30,33))
         self.right_idle3 = self.right_idle_spritesheet.subsurface(pygame.Rect(225,63,30,33))
@@ -163,7 +163,7 @@ class  Zombie(Enemy):
 
         #Attack spritesheet
         self.right_attack_spritesheet = pygame.image.load(#loading spritesheet
-            'Programming Project/Assets/CharacterAssets/Enemy/Zombie/Wild Zombie/Attack_1.png')
+            'Assets/CharacterAssets/Enemy/Zombie/Wild Zombie/Attack_1.png')
         self.right_attack1 = self.right_attack_spritesheet.subsurface(pygame.Rect(32,54,37,42))
         self.right_attack2 = self.right_attack_spritesheet.subsurface(pygame.Rect(128,52,36,44))
         self.right_attack3 = self.right_attack_spritesheet.subsurface(pygame.Rect(224,49,54,47))
@@ -176,7 +176,7 @@ class  Zombie(Enemy):
 
         #Death spritesheet
         self.right_dead_spritesheet = pygame.image.load(#loading spritesheet
-            'Programming Project/Assets/CharacterAssets/Enemy/Zombie/Wild Zombie/Dead.png')
+            'Assets/CharacterAssets/Enemy/Zombie/Wild Zombie/Dead.png')
         self.right_dead1 = self.right_dead_spritesheet.subsurface(pygame.Rect(18,51,45,45))
         self.right_dead2 = self.right_dead_spritesheet.subsurface(pygame.Rect(114,50,45,46))
         self.right_dead3 = self.right_dead_spritesheet.subsurface(pygame.Rect(210,53,63,43))
@@ -219,7 +219,7 @@ class  Werewolf(Enemy):
     def import_enemy_assets(self):
         #Walk Spritesheet
         self.right_walk_spritesheet = pygame.image.load(#loading spritesheet
-			'Programming Project/Assets/CharacterAssets/Enemy/Werewolf/Black_Werewolf/walk.png')
+			'Assets/CharacterAssets/Enemy/Werewolf/Black_Werewolf/walk.png')
         self.right_walk1 = self.right_walk_spritesheet.subsurface(pygame.Rect(19,53,86,75))
         #self.right_walk1_scaled = pygame.transform.scale(self.right_walk1,(32,32))
         self.right_walk2 = self.right_walk_spritesheet.subsurface(pygame.Rect(148,52,84,76))
@@ -247,7 +247,7 @@ class  Werewolf(Enemy):
 
         #Idle spritesheet
         self.right_idle_spritesheet = pygame.image.load(#loading spritesheet
-            'Programming Project/Assets/CharacterAssets/Enemy/Werewolf/Black_Werewolf/Idle.png')
+            'Assets/CharacterAssets/Enemy/Werewolf/Black_Werewolf/Idle.png')
         self.right_idle1 = self.right_idle_spritesheet.subsurface(pygame.Rect(36,71,76,57))
         self.right_idle2 = self.right_idle_spritesheet.subsurface(pygame.Rect(163,71,77,57))
         self.right_idle3 = self.right_idle_spritesheet.subsurface(pygame.Rect(291,70,77,58))
@@ -268,7 +268,7 @@ class  Werewolf(Enemy):
         
         #Attack spritesheet
         self.right_attack_spritesheet = pygame.image.load(#loading spritesheet
-            'Programming Project/Assets/CharacterAssets/Enemy/Werewolf/Black_Werewolf/Attack_1.png')
+            'Assets/CharacterAssets/Enemy/Werewolf/Black_Werewolf/Attack_1.png')
         self.right_attack1 = self.right_attack_spritesheet.subsurface(pygame.Rect(23,53,86,75))
         self.right_attack2 = self.right_attack_spritesheet.subsurface(pygame.Rect(152,44,80,84))
         self.right_attack3 = self.right_attack_spritesheet.subsurface(pygame.Rect(283,42,77,86))
@@ -285,7 +285,7 @@ class  Werewolf(Enemy):
 
         #Death spritesheet
         self.right_dead_spritesheet = pygame.image.load(#loading spritesheet
-            'Programming Project/Assets/CharacterAssets/Enemy/Werewolf/Black_Werewolf/Dead.png')
+            'Assets/CharacterAssets/Enemy/Werewolf/Black_Werewolf/Dead.png')
         self.right_dead1 = self.right_dead_spritesheet.subsurface(pygame.Rect(19,78,83,50))
         self.right_dead2 = self.right_dead_spritesheet.subsurface(pygame.Rect(147,106,89,22))
 
@@ -323,7 +323,7 @@ class  Vampire(Enemy):
     def import_enemy_assets(self):
         #Walk Spritesheet
         self.right_walk_spritesheet = pygame.image.load(#loading spritesheet
-			'Programming Project/Assets/CharacterAssets/Enemy/Vampire/Converted_Vampire/Walk.png')
+			'Assets/CharacterAssets/Enemy/Vampire/Converted_Vampire/Walk.png')
         self.right_walk1 = self.right_walk_spritesheet.subsurface(pygame.Rect(27,52,42,76))
         #self.right_walk1_scaled = pygame.transform.scale(self.right_walk1,(32,32))
         self.right_walk2 = self.right_walk_spritesheet.subsurface(pygame.Rect(155,51,48,77))
@@ -345,7 +345,7 @@ class  Vampire(Enemy):
         
         #Idle spritesheet
         self.right_idle_spritesheet = pygame.image.load(#loading spritesheet
-            'Programming Project/Assets/CharacterAssets/Enemy/Vampire/Converted_Vampire/Idle.png')
+            'Assets/CharacterAssets/Enemy/Vampire/Converted_Vampire/Idle.png')
         self.right_idle1 = self.right_idle_spritesheet.subsurface(pygame.Rect(30,52,49,76))
         self.right_idle2 = self.right_idle_spritesheet.subsurface(pygame.Rect(158,51,49,77))
         self.right_idle3 = self.right_idle_spritesheet.subsurface(pygame.Rect(286,51,49,77))
@@ -360,7 +360,7 @@ class  Vampire(Enemy):
         
         #Attack spritesheet
         self.right_attack_spritesheet = pygame.image.load(#loading spritesheet
-            'Programming Project/Assets/CharacterAssets/Enemy/Vampire/Converted_Vampire/Attack_1.png')
+            'Assets/CharacterAssets/Enemy/Vampire/Converted_Vampire/Attack_1.png')
         self.right_attack1 = self.right_attack_spritesheet.subsurface(pygame.Rect(15,50,59,78))
         self.right_attack2 = self.right_attack_spritesheet.subsurface(pygame.Rect(149,49,55,79))
         self.right_attack3 = self.right_attack_spritesheet.subsurface(pygame.Rect(311,53,32,75))
@@ -375,7 +375,7 @@ class  Vampire(Enemy):
 
         #Death spritesheet
         self.right_dead_spritesheet = pygame.image.load(#loading spritesheet
-            'Programming Project/Assets/CharacterAssets/Enemy/Vampire/Converted_Vampire/Dead.png')
+            'Assets/CharacterAssets/Enemy/Vampire/Converted_Vampire/Dead.png')
         self.right_dead1 = self.right_dead_spritesheet.subsurface(pygame.Rect(33,57,65,71))
         self.right_dead2 = self.right_dead_spritesheet.subsurface(pygame.Rect(161,57,65,71))
         self.right_dead3 = self.right_dead_spritesheet.subsurface(pygame.Rect(283,57,71,71))
@@ -418,9 +418,9 @@ class  Vampire(Enemy):
         if self.check_death():
             self.end = True
             self.screen = pygame.display.set_mode((WIDTH, HEIGHT))
-            DEATH_TEXT1 = pygame.font.Font("Programming Project/Assets/BackgroundAssets/Font/font.ttf", 20).render(
+            DEATH_TEXT1 = pygame.font.Font("Assets/BackgroundAssets/Font/font.ttf", 20).render(
                 "You have won.", 1, BLACK)
-            DEATH_TEXT2 = pygame.font.Font("Programming Project/Assets/BackgroundAssets/Font/font.ttf", 20).render(
+            DEATH_TEXT2 = pygame.font.Font("Assets/BackgroundAssets/Font/font.ttf", 20).render(
 				"Congrats", 1, BLACK)
 			
             self.screen.blit(DEATH_TEXT1, (WIDTH / 2 - DEATH_TEXT1.get_width() / 2, HEIGHT / 3))#displays text onscreen

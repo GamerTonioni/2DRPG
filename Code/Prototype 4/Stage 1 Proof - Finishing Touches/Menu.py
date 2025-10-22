@@ -12,11 +12,11 @@ SCREEN = pygame.display.set_mode((WIDTH, HEIGHT))#sets up a surface with
 #dimensions 1200 by 600 using variables
 pygame.display.set_caption("Main Menu")#sets the caption as 'Main Menu'
 
-BG = pygame.image.load("Programming Project/Assets/BackgroundAssets/MenuBackground.png")
+BG = pygame.image.load("Assets/BackgroundAssets/MenuBackground.png")
 #assigns the MenuBackground image as BG
 
 def get_font(size):#defines a function and takes in size
-    return pygame.font.Font("Programming Project/Assets/BackgroundAssets/Font/font.ttf", size)
+    return pygame.font.Font("Assets/BackgroundAssets/Font/font.ttf", size)
 #creates a new font object with size parameter specifying the font size
 
 def tutorial():#Define a function to show the tutorial screen
@@ -91,13 +91,13 @@ def main_menu():#Define the main menu function
         MENU_RECT = MENU_TEXT.get_rect(center=(WIDTH//2, 100))
 
         # Create buttons for the main menu
-        PLAY_BUTTON = Button(image=pygame.image.load("Programming Project/Assets/BackgroundAssets/Button/Play Rect2.png"), pos=(WIDTH//2, 200), 
+        PLAY_BUTTON = Button(image=pygame.image.load("Assets/BackgroundAssets/Button/Play Rect2.png"), pos=(WIDTH//2, 200), 
                             text_input="PLAY", font=get_font(40), base_colour=WHITE, hovering_colour=GREEN)
-        TUTORIAL_BUTTON = Button(image=pygame.image.load("Programming Project/Assets/BackgroundAssets/Button/Settings Rect2.png"), pos=(WIDTH//2, 300),
+        TUTORIAL_BUTTON = Button(image=pygame.image.load("Assets/BackgroundAssets/Button/Settings Rect2.png"), pos=(WIDTH//2, 300),
                             text_input="TUTORIAL", font= get_font(40), base_colour=WHITE, hovering_colour=GREEN)
-        LEADERBOARD_BUTTON = Button(image=pygame.image.load("Programming Project/Assets/BackgroundAssets/Button/Settings Rect2.png"), pos=(WIDTH//2, 400), 
+        LEADERBOARD_BUTTON = Button(image=pygame.image.load("Assets/BackgroundAssets/Button/Settings Rect2.png"), pos=(WIDTH//2, 400), 
                             text_input="LEADERBOARD", font=get_font(40), base_colour=WHITE, hovering_colour=GREEN)
-        QUIT_BUTTON = Button(image=pygame.image.load("Programming Project/Assets/BackgroundAssets/Button/Quit Rect2.png"), pos=(WIDTH//2, 500),
+        QUIT_BUTTON = Button(image=pygame.image.load("Assets/BackgroundAssets/Button/Quit Rect2.png"), pos=(WIDTH//2, 500),
                             text_input="QUIT", font=get_font(40), base_colour=WHITE, hovering_colour=GREEN)
 
         SCREEN.blit(MENU_TEXT, MENU_RECT)#Blit the menu text onto the screen

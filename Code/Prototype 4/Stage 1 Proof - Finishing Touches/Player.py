@@ -6,7 +6,7 @@ class Player(Character):#player class containing animations,input, status, coold
 	def __init__(self,position,groups,obstacle_sprites):#initialise player object
 		super().__init__(groups)
 		self.image = pygame.image.load(#load player image
-			'Programming Project/Assets/CharacterAssets/Player/Woodcutter/Woodcutter.png').convert_alpha()
+			'Assets/CharacterAssets/Player/Woodcutter/Woodcutter.png').convert_alpha()
 		self.rect = self.image.get_rect(topleft = position)#set the position of the player object
 		self.hitbox = self.rect.inflate(0,-10)#set the hitbox for the player object
 		self.import_player_assets()#graphics set up for the player object
@@ -40,7 +40,7 @@ class Player(Character):#player class containing animations,input, status, coold
 	def import_player_assets(self):#method for importing player animations
 		#Walking spritesheet with an image stored in a variable
 		self.right_walk_spritesheet = pygame.image.load(
-			'Programming Project/Assets/CharacterAssets/Player/Woodcutter/Woodcutter_walk.png')
+			'Assets/CharacterAssets/Player/Woodcutter/Woodcutter_walk.png')
 		self.right_walk1 = self.right_walk_spritesheet.subsurface(pygame.Rect(7,16,17,32))
 		self.right_walk2 = self.right_walk_spritesheet.subsurface(pygame.Rect(56,15,15,33))
 		self.right_walk3 = self.right_walk_spritesheet.subsurface(pygame.Rect(107,14,14,34))
@@ -56,7 +56,7 @@ class Player(Character):#player class containing animations,input, status, coold
 		self.left_walk6 = pygame.transform.flip(self.right_walk6,True,False)
 		##Idle spritesheet with an image stored in a variable
 		self.right_idle_spritesheet = pygame.image.load(
-			'Programming Project/Assets/CharacterAssets/Player/Woodcutter/Woodcutter_idle.png')
+			'Assets/CharacterAssets/Player/Woodcutter/Woodcutter_idle.png')
 		self.right_idle1 = self.right_idle_spritesheet.subsurface(pygame.Rect(1,16,26,32))
 		self.right_idle2 = self.right_idle_spritesheet.subsurface(pygame.Rect(49,16,26,32))
 		self.right_idle3 = self.right_idle_spritesheet.subsurface(pygame.Rect(96,16,26,32))
@@ -69,7 +69,7 @@ class Player(Character):#player class containing animations,input, status, coold
 
 		#Attack spritesheet with an image stored in a variable
 		self.right_attack_spritesheet = pygame.image.load(
-			'Programming Project/Assets/CharacterAssets/Player/Woodcutter/Woodcutter_attack1.png')
+			'Assets/CharacterAssets/Player/Woodcutter/Woodcutter_attack1.png')
 		self.right_attack1 = self.right_attack_spritesheet.subsurface(pygame.Rect(1,16,26,32))
 		self.right_attack2 = self.right_attack_spritesheet.subsurface(pygame.Rect(49,15,26,33))
 		self.right_attack3 = self.right_attack_spritesheet.subsurface(pygame.Rect(99,10,22,38))
@@ -199,9 +199,9 @@ class Player(Character):#player class containing animations,input, status, coold
 		if self.check_death():
 			self.end = True
 			self.screen = pygame.display.set_mode((WIDTH, HEIGHT))
-			DEATH_TEXT1 = pygame.font.Font("Programming Project/Assets/BackgroundAssets/Font/font.ttf", 20).render(
+			DEATH_TEXT1 = pygame.font.Font("Assets/BackgroundAssets/Font/font.ttf", 20).render(
                 "You have died.", 1, WHITE)
-			DEATH_TEXT2 = pygame.font.Font("Programming Project/Assets/BackgroundAssets/Font/font.ttf", 20).render(
+			DEATH_TEXT2 = pygame.font.Font("Assets/BackgroundAssets/Font/font.ttf", 20).render(
 				"Game Over", 1, WHITE)
 			
 			self.screen.blit(DEATH_TEXT1, (WIDTH / 2 - DEATH_TEXT1.get_width() / 2, HEIGHT / 3))#displays text onscreen

@@ -34,10 +34,10 @@ class Singleplayer:
                         self.running = False
                         pygame.quit()
                         quit()
-            PAUSE_TEXT1 = pygame.font.Font("Programming Project/Assets/BackgroundAssets/Font/font.ttf", 20).render(
+            PAUSE_TEXT1 = pygame.font.Font("Assets/BackgroundAssets/Font/font.ttf", 20).render(
                 "PAUSED", 1, WHITE)
 
-            PAUSE_TEXT2 = pygame.font.Font("Programming Project/Assets/BackgroundAssets/Font/font.ttf", 20).render(
+            PAUSE_TEXT2 = pygame.font.Font("Assets/BackgroundAssets/Font/font.ttf", 20).render(
                 "Press P to resume or Q to quit.", 1, WHITE)
             
             self.screen.blit(PAUSE_TEXT1, (WIDTH / 2 - PAUSE_TEXT1.get_width() / 2, HEIGHT / 3))#displays text onscreen
@@ -78,7 +78,7 @@ class Singleplayer:
 
 #if __name__ == '__main__':
     # # Connect to the database (creates the database if it doesn't exist)
-    # conn = sqlite3.connect('Programming Project/Code/Prototype 3/Stage 2 Proof - Improvements/users.db')
+    # conn = sqlite3.connect('Code/Prototype 3/Stage 2 Proof - Improvements/users.db')
 
     # # Create a cursor object to execute SQL commands
     # c = conn.cursor()

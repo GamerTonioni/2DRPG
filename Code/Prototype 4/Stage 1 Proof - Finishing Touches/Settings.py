@@ -4,7 +4,7 @@ WIDTH = 1280#width, height and FPS of window screen set up
 HEIGHT = 680
 FPS = 60
 TILESIZE = 64
-FONT = 'Programming Project/Assets/BackgroundAssets/Font/font.ttf'
+FONT = 'Assets/BackgroundAssets/Font/font.ttf'
 
 '''Colour constants'''
 BLACK = (0,0,0)#black

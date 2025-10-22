@@ -5,7 +5,7 @@ from Singleplayer import Singleplayer
 def setup_database():
     pygame.init()
     # Connect to the database (creates the database if it doesn't exist)
-    conn = sqlite3.connect('Programming Project/Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
+    conn = sqlite3.connect('Code/Prototype 4/Stage 1 Proof - Finishing Touches/users.db')
 
     # Create a cursor object to execute SQL commands
     c = conn.cursor()
